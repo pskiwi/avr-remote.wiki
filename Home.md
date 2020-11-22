@@ -3,9 +3,9 @@
 Android remote control for Denon and Marantz receivers.
 [Google Play Store Link](https://play.google.com/store/apps/details?id=de.pskiwi.avrremote)
 
-## Wiki
-FAQ
-[Wiki](https://github.com/pskiwi/avr-remote/wiki)
+## FAQ
+
+[FAQ](https://github.com/pskiwi/avr-remote/wiki/FAQ)
 
 ## Issues
 
